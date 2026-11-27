@@ -1,4 +1,4 @@
-<h1 align="center"><b>Hey! I'm Ximena</b><img alt="Hola" width="70px" align="center" src="https://media.tenor.com/v94igzx3v-EAAAAj/bugcat-capoo.gif"></img></h1> <p align="center"> 2nd-year Multiplatform Application Development (DAM) student · Madrid 🇪🇸<br> Clean code, good music and way too many hours in video games. </p> <p align="center"> <img src="https://img.shields.io/badge/Status-Looking_for_apprenticeships-8A2BE2?style=for-the-badge" alt="Looking for apprenticeships"/> <img src="https://img.shields.io/badge/Year-2nd_DAM-blue?style=for-the-badge" alt="2nd year DAM"/> </p>
+<h1 align="center"><b>Hey! I'm Ximena</b><img alt="Hola" width="70px" align="center" src="https://media.tenor.com/v94igzx3v-EAAAAj/bugcat-capoo.gif"></img></h1> <p align="center"> 2nd-year Multiplatform Application Development (DAM) student · Madrid 🇪🇸<br> Clean code, good music and way too many hours in video games. </p> <p align="center"> <img src="https://img.shields.io/badge/Status-Looking_for_internships-8A2BE2?style=for-the-badge" alt="Looking for internships"/> <img src="https://img.shields.io/badge/Year-2nd_DAM-blue?style=for-the-badge" alt="2nd year DAM"/> </p>
 
 ## 👩‍💻 About Me
 Hi! I'm Ximena, a developer-in-the-making from Madrid. I study Multiplatform Application Development, and what I enjoy most is that moment when something that made zero sense for days suddenly clicks. I'm not a "read the docs once and get it" person: I learn by building small things, breaking them, and slowly figuring out why they broke.
@@ -9,70 +9,82 @@ I'm still figuring a lot of things out, and honestly I'm enjoying the process.
 
 ## 🛠️ Tech Stack
 
-### 📋 Programming languages
+### 📋 Programming Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://camo.githubusercontent.com/8b71566629b80e31fd061b60ade00d0f0c1a0a693e9d72eb110634f328c16f17/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f707974686f6e2d2532333336373041302e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d666664643534)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 
-### 📱 Desktop & mobile development
+### 📱 Desktop & Mobile Development
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
 ![Java Swing](https://img.shields.io/badge/Java_Swing-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-4285F4?style=for-the-badge&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Scene Builder](https://img.shields.io/badge/Scene_Builder-4285F4?style=for-the-badge&logo=openjdk&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-%23000000.svg?style=for-the-badge&logo=ios&logoColor=white)
 
-### 💻 Web & markup
+### 💾 Databases & Data Access
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-%23003545.svg?style=for-the-badge&logo=mariadb&logoColor=white)
+![PL/SQL](https://img.shields.io/badge/Oracle_PL/SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![BaseX](https://img.shields.io/badge/BaseX_(XML_DB)-005A9C?style=for-the-badge&logo=xml&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### 💻 Web & Markup
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://camo.githubusercontent.com/a71c7f6a4380841423b7627a6b60f97f48c3804a0647a263b3282a8b04c7940c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6373732d2532333636333339392e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d637373266c6f676f436f6c6f723d7768697465)
+![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
 ![XML](https://img.shields.io/badge/XML_/_XSD_/_XSLT-005A9C?style=for-the-badge&logo=xml&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
-### 💾 Databases & data access
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/Oracle_PL/SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![BaseX](https://img.shields.io/badge/BaseX_(XML_DB)-005A9C?style=for-the-badge&logo=xml&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MariaDB](https://camo.githubusercontent.com/ff036e1915e9efe934c2d38ef1e8348beba5efaa63ed5eae7129b0b3d4fce32f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d6172696144422d2532333030333534352e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d6d617269616462266c6f676f436f6c6f723d7768697465)
-
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white)
-
-### 🔌 Networking & virtualization
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-
-### 🎛️ Operating systems
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://camo.githubusercontent.com/39390d640e9397158d59d99189361abd7bf8116397d3e3f94a18b9e43475fb34/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e75782d2532334643433632342e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d6c696e7578266c6f676f436f6c6f723d626c61636b)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-### 🚨 Version control
+### ☁️ Cloud, DevOps & Build Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white)
 
-### 🎮 Game development
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-
-### 🗒️ IDEs & tools
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+### 🗒️ IDEs & Tools
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Rider](https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white)
-![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-%23FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white)
+![Rider](https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white)
 ![Oracle SQL Developer](https://img.shields.io/badge/Oracle_SQL_Developer-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-### 🎨 Design & productivity tools
+### 🔌 Systems & Networking
+![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![macOS](https://img.shields.io/badge/mac%20os-%23000000.svg?style=for-the-badge&logo=macos&logoColor=F0F0F0&logoSize=auto)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+
+### 🎮 Game Development
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![Scratch](https://img.shields.io/badge/Scratch-%23FF6600.svg?style=for-the-badge&logo=scratch&logoColor=white)
+
+### 🎨 Design & Modeling
 ![UML](https://img.shields.io/badge/UML-FABD14?style=for-the-badge&logo=uml&logoColor=black)
-![Draw.io](https://camo.githubusercontent.com/90a6238e9b47dee3f438160e29d8031191fa3c5e948b9aa0c84ed6db87441164/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f64726177696f2d2532334630383730352e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d6469616772616d732e6e6574266c6f676f436f6c6f723d7768697465)
+![Draw.io](https://img.shields.io/badge/draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+![ERDPlus](https://img.shields.io/badge/ERDPlus-2D6CDF?style=for-the-badge&logo=databricks&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Scene Builder](https://img.shields.io/badge/Scene_Builder-4285F4?style=for-the-badge&logo=openjdk&logoColor=white)
-![Gimp](https://camo.githubusercontent.com/89e6c9146fb3d397d910c2d702f3356d20830d8cf5ae744ddbf1b2fd23a6a9ed/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f47696d702d2532333635374438422e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d67696d70266c6f676f436f6c6f723d464646464646)
-![Tinkercad](https://camo.githubusercontent.com/6b73f886c64d67d918108f1784127df8aac7c6cb62657119d4dea32dfbfea6bb/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f54696e6b65726361642d2532333134373744312e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d74696e6b6572636164266c6f676f436f6c6f723d7768697465)
+![Gimp](https://img.shields.io/badge/Gimp-%23657D8B.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)
+![Tinkercad](https://img.shields.io/badge/Tinkercad-%231477D1.svg?style=for-the-badge&logo=tinkercad&logoColor=white)
+
+### 📎 Office & Business
 ![Odoo](https://img.shields.io/badge/Odoo_(ERP)-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-%2334A853.svg?style=for-the-badge&logo=googlesheets&logoColor=white)
+![LibreOffice](https://img.shields.io/badge/LibreOffice-%2318A303.svg?style=for-the-badge&logo=LibreOffice&logoColor=white)
 
 ## ‼️ Fun Facts
 - 🐛 I can spend 6 hours debugging and another 6 on a single track, and call both a productive day.
